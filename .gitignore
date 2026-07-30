@@ -1,0 +1,44 @@
+# Binaries
+*.exe
+*.msi
+*.dll
+*.so
+*.dylib
+
+# Archives
+*.rar
+*.zip
+*.tar.gz
+*.7z
+
+# Node
+node_modules/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets
+*.key
+*.pem
+*secret*
+*password*
+*.env
+.env.*
+
+# Logs
+*.log
+log/
+
+# Temp
+*.tmp
+*.temp
+~$*
